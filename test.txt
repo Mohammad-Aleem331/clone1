@@ -1,1 +1,2 @@
 this is first line of text
+this new line after cloning
